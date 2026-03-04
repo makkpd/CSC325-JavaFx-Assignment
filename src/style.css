@@ -1,0 +1,54 @@
+/* ===== MENU BAR ===== */
+.menu-bar {
+    -fx-background-color: #8B4513;
+}
+
+.menu-bar .label {
+    -fx-text-fill: black;
+    -fx-font-size: 14px;
+}
+
+/* ===== LEFT PANEL ===== */
+.left-panel {
+    -fx-background-color: #B07D35;
+    -fx-pref-width: 180px;
+}
+
+/* ===== RIGHT PANEL ===== */
+.right-panel {
+    -fx-background-color: #7CFC00;
+    -fx-pref-width: 280px;
+}
+
+.text-field {
+    -fx-background-radius: 5;
+    -fx-border-radius: 5;
+}
+
+/* ===== BUTTONS ===== */
+.action-button {
+    -fx-background-color: #B07D35;
+    -fx-text-fill: black;
+    -fx-font-size: 14px;
+    -fx-pref-width: 200px;
+    -fx-pref-height: 45px;
+    -fx-background-radius: 15;
+}
+
+/* ===== TABLE ===== */
+.table-view {
+    -fx-border-color: lightgray;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #C0C0C0;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: white;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    -fx-background-color: #C0C0C0;
+}
